@@ -1,3 +1,4 @@
+#projekt Snake - Pygame
 import pygame
 
 
