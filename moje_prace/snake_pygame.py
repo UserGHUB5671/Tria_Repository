@@ -109,7 +109,7 @@ class SnakeGame:
         while self.bezi:
             self.zpracuj_udalosti()
             self.vykresli()
-            self.hodiny.tick(rychlost_fps)
+            self.hodiny.tick(rychlost_FPS)
 
         pygame.quit()
 
